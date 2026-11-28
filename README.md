@@ -1,17 +1,25 @@
 # FlowScribe Releases
 
-Offizielle Downloads und Updates für **FlowScribe**, die Diktier-App für Windows 10 und 11 von [Manuel Landeck / Firmenflow](https://www.firmenflow.de). Du sprichst, FlowScribe schreibt, in jeder App. Spracherkennung und KI laufen lokal auf deinem PC, ohne Konto und ohne Abo.
+Offizielle Downloads und Updates für **FlowScribe**, die kostenlose Diktier-App für Windows 10 und 11 von [Manuel Landeck / Firmenflow](https://www.firmenflow.de/). Du sprichst, FlowScribe schreibt, direkt dort, wo dein Cursor steht. Spracherkennung und optionale KI laufen lokal auf deinem PC, ohne Konto und ohne Abo.
 
-Dieses Repository enthält nur die fertigen Dateien (Setup, Portable, `latest.json` für die Auto-Updates). Der Quellcode liegt privat.
+- **Produktseite (Deutsch):** [https://flowscribe.pro/](https://flowscribe.pro/)
+- **Anleitung: In Word diktieren (DE):** [https://flowscribe.pro/word-diktieren](https://flowscribe.pro/word-diktieren)
+- **Anleitung: Sprachnachricht in Text (DE):** [https://flowscribe.pro/sprachnachricht-in-text](https://flowscribe.pro/sprachnachricht-in-text)
+- **English Product Page:** [https://flowscribe.pro/en](https://flowscribe.pro/en)
+- **Guide: Dictate in Word on Windows (EN):** [https://flowscribe.pro/en/dictate-in-word](https://flowscribe.pro/en/dictate-in-word)
+- **Guide: Voice Message to Text (EN):** [https://flowscribe.pro/en/voice-message-to-text](https://flowscribe.pro/en/voice-message-to-text)
 
-## Download
+Dieses Repository enthält nur die fertigen Installationspakete (Setup, Portable, `latest.json` für automatische Updates). Der Quellcode liegt privat.
 
-Die Downloads stehen unter [Releases](https://github.com/manuelos19-ops/flowscribe-releases/releases). FlowScribe ist zurzeit in der Beta.
+## Download (aktuell Beta v0.9.7)
 
 | Variante | Datei | Für wen? |
 | --- | --- | --- |
 | **Setup** | `FlowScribe_<Version>_x64-setup.exe` | Installiert pro Benutzer ohne Admin-Rechte, Updates kommen automatisch |
 | **Portable** | `FlowScribe_<Version>_x64-portable.zip` | Entpacken und starten, gut für USB-Sticks und PCs ohne Installationsrechte |
+
+- Direkt laden: [Setup (.exe)](https://flowscribe.pro/download) · [Portable (.zip)](https://flowscribe.pro/download?typ=portable)
+- Alle Versionen & Release-Notes: [Releases](https://github.com/Firmenflow/flowscribe-releases/releases)
 
 ## Prüfen
 
@@ -33,4 +41,4 @@ Die installierte FlowScribe fragt höchstens einmal am Tag hier nach einer neuen
 
 ## Anbieter und Datenschutz
 
-FlowScribe kommt von Manuel Landeck, Firmenflow, Wesel. [Impressum](https://www.firmenflow.de/impressum) · [Datenschutzerklärung](https://www.firmenflow.de/datenschutz)
+FlowScribe kommt von Manuel Landeck, [Firmenflow](https://www.firmenflow.de/), Wesel. [Impressum](https://www.firmenflow.de/impressum) · [Datenschutzerklärung](https://www.firmenflow.de/datenschutz)
